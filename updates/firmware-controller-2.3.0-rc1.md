@@ -33,12 +33,12 @@ Please note the documentation site has separate tabs (base URLs) for Stable vers
 
 Full Z1 support arrives in this release for both firmware and Controller:
 
-* **Firmware**: This is the first release that has the [Community Firmware support for the Z1 platform](https://carvera-community.gitbook.io/docs/dev/compatibility#z1-firmware-compatibility). We have been able to add Z1 machine support to the existing codebase. This means that previously developed Community firmware functionality is available on the Z1, and features developed in future will benefit owners of all three machine models.
-* **Controller**: Z1 specific feature support has been added: [Z1 USB connection](https://carvera-community.gitbook.io/docs/dev/controller/features/z1-usb-support), [firmware updater](https://carvera-community.gitbook.io/docs/dev/controller/features/firmware-updater#z1-firmware-type-detection), Z1 bed background, and Auto Blow / Auto Bed Clean / Ionizer / Timelapse toggles on the Config and Run screen.
+* **Firmware**: This is the first release that has the [Community Firmware support for the Z1 platform](https://carvera-community.gitbook.io/docs/compatibility#z1-firmware-compatibility). We have been able to add Z1 machine support to the existing codebase. This means that previously developed Community firmware functionality is available on the Z1, and features developed in future will benefit owners of all three machine models.
+* **Controller**: Z1 specific feature support has been added: [Z1 USB connection](https://carvera-community.gitbook.io/docs/controller/features/z1-usb-support), [firmware updater](https://carvera-community.gitbook.io/docs/controller/features/firmware-updater#z1-firmware-type-detection), Z1 bed background, and Auto Blow / Auto Bed Clean / Ionizer / Timelapse toggles on the Config and Run screen.
 
 ### Stock Simulation
 
-Another big addition this release is [Stock Simulation](https://carvera-community.gitbook.io/docs/dev/controller/features/stock-simulation) in the G-Code viewer. Load a file and the viewer can show a 3D preview of the finished part carved out of a block of stock. This capability follows on from the previous work in 2.2.0 to enhance the controller with tool geometry knowledge via metadata in comments of the G-code file.
+Another big addition this release is [Stock Simulation](https://carvera-community.gitbook.io/docs/controller/features/stock-simulation) in the G-Code viewer. Load a file and the viewer can show a 3D preview of the finished part carved out of a block of stock. This capability follows on from the previous work in 2.2.0 to enhance the controller with tool geometry knowledge via metadata in comments of the G-code file.
 
 <figure><img src="../.gitbook/assets/639666549-7a2e7206-adcc-4fdd-b4fb-64bd06353cc9.gif" alt="" width="563"><figcaption></figcaption></figure>
 
@@ -52,7 +52,7 @@ Material presets (wood, aluminium, PCB, copper, acrylic, and more) change the re
 
 ### Firmware Update Screen
 
-The [firmware and controller update experience](https://carvera-community.gitbook.io/docs/dev/controller/features/firmware-updater) has been completely reworked. The new update screen fetches version data from the GitHub Releases API, shows inline release notes with category badges and clickable links, and provides platform-aware download buttons.
+The [firmware and controller update experience](https://carvera-community.gitbook.io/docs/controller/features/firmware-updater) has been completely reworked. The new update screen fetches version data from the GitHub Releases API, shows inline release notes with category badges and clickable links, and provides platform-aware download buttons.
 
 <figure><img src="../.gitbook/assets/firmware_updater.png" alt="" width="563"><figcaption></figcaption></figure>
 
@@ -60,7 +60,7 @@ A **one-click Install Firmware** button downloads the binary from GitHub, verifi
 
 ### File Browser
 
-The nested Remote / Local file popup has been replaced by a [tab-based File Browser](https://carvera-community.gitbook.io/docs/dev/controller/features/file-browser). It has two tabs - **CNC machine** and **This device** - provide a single, clean interface for browsing, uploading, downloading, and selecting files. The current path is shown under the tab name, this is where the file will be sent if uploading/downloading. Makera Studio thumbnail previews display when available.
+The nested Remote / Local file popup has been replaced by a [tab-based File Browser](https://carvera-community.gitbook.io/docs/controller/features/file-browser). It has two tabs - **CNC machine** and **This device** - provide a single, clean interface for browsing, uploading, downloading, and selecting files. The current path is shown under the tab name, this is where the file will be sent if uploading/downloading. Makera Studio thumbnail previews display when available.
 
 <figure><img src="../.gitbook/assets/browser.jpg" alt=""><figcaption></figcaption></figure>
 
@@ -78,7 +78,7 @@ Building on the 2.2.0 viewer overhaul, this release adds several more features:
 
 ### MDI Intellisense
 
-The [MDI Terminal](https://carvera-community.gitbook.io/docs/dev/controller/features/mdi-terminal) and G-code file viewer now include IntelliSense-like command assistance:
+The [MDI Terminal](https://carvera-community.gitbook.io/docs/controller/features/mdi-terminal) and G-code file viewer now include IntelliSense-like command assistance:
 
 * **Command popups** - selecting a line in the file viewer, or typing in the MDI input, shows a popup explaining the command: its name, a short description, and parameter details. Recognised commands include G-codes, M-codes, and console (SimpleShell) commands.
 * **Syntax highlighting** - G/M codes, comments, O-code constructs, and SimpleShell commands are colour-highlighted in the MDI history. Highlighting colours are customisable in Controller settings.
@@ -88,13 +88,13 @@ The [MDI Terminal](https://carvera-community.gitbook.io/docs/dev/controller/feat
 
 ### Keyboard Shortcuts
 
-All keyboard controls are now fully configurable via **Settings →** [**Keyboard Shortcuts**](https://carvera-community.gitbook.io/docs/dev/controller/features/keyboard-shortcuts). Shortcuts are organised by context (Global, Jogging, MDI) with conflict detection. New default shortcuts include Ctrl+G (focus G-code viewer), Ctrl+O (open file browser), Ctrl+J (toggle keyboard jogging), and Ctrl+K (switch jog mode). The Y-axis jog keys automatically respect the **Invert Y-Axis** setting on first launch.
+All keyboard controls are now fully configurable via **Settings →** [**Keyboard Shortcuts**](https://carvera-community.gitbook.io/docs/controller/features/keyboard-shortcuts). Shortcuts are organised by context (Global, Jogging, MDI) with conflict detection. New default shortcuts include Ctrl+G (focus G-code viewer), Ctrl+O (open file browser), Ctrl+J (toggle keyboard jogging), and Ctrl+K (switch jog mode). The Y-axis jog keys automatically respect the **Invert Y-Axis** setting on first launch.
 
 <figure><img src="../.gitbook/assets/shortcuts.png" alt="" width="563"><figcaption></figcaption></figure>
 
 ### Facing Wizard Updates
 
-The [Facing Wizard](https://carvera-community.gitbook.io/docs/dev/controller/features/facing-widget) gains two new milling patterns - **Rectangular** **Spiral** (outside-in rectangular with optional corner radius) and **Round Spiral** - and now supports placing the WCS origin at the **centre** of the facing area instead of a corner.
+The [Facing Wizard](https://carvera-community.gitbook.io/docs/controller/features/facing-widget) gains two new milling patterns - **Rectangular** **Spiral** (outside-in rectangular with optional corner radius) and **Round Spiral** - and now supports placing the WCS origin at the **centre** of the facing area instead of a corner.
 
 <figure><img src="../.gitbook/assets/649787988-0d3ff12e-7cf1-46f1-a056-48c23a63534f.png" alt="" width="563"><figcaption></figcaption></figure>
 
@@ -106,13 +106,13 @@ The [Facing Wizard](https://carvera-community.gitbook.io/docs/dev/controller/fea
 
 ### Controller Guide Tour
 
-New users are welcomed to the Controller with a [guided tour](https://carvera-community.gitbook.io/docs/dev/controller/features/guided-tour) of the main UI interface elements. For many users of the Carvera they would be familiar with the interface as the original base of the application is the Makera Controller, but understandably many Z1 users would not have used this application. This guided tour works without a connection to real machine, so it can also be used by eager owners while they are waiting for their machines to arrive.
+New users are welcomed to the Controller with a [guided tour](https://carvera-community.gitbook.io/docs/controller/features/guided-tour) of the main UI interface elements. For many users of the Carvera they would be familiar with the interface as the original base of the application is the Makera Controller, but understandably many Z1 users would not have used this application. This guided tour works without a connection to real machine, so it can also be used by eager owners while they are waiting for their machines to arrive.
 
 <figure><img src="../.gitbook/assets/Screenshot 2026-10-13 at 4.25.43 pm.png" alt="" width="375"><figcaption></figcaption></figure>
 
 ### Improved Analog Spindle Control
 
-Different types of spindles can be controlled by the firmware, including those that support [speed request by analog ](https://carvera-community.gitbook.io/docs/dev/firmware/features/spindle-control-types/analog-spindle-control)signal. This functionality has always been present since it came from the upstream Smoothieware source, but in this release we add some improvements:<br>
+Different types of spindles can be controlled by the firmware, including those that support [speed request by analog ](https://carvera-community.gitbook.io/docs/firmware/features/spindle-control-types/analog-spindle-control)signal. This functionality has always been present since it came from the upstream Smoothieware source, but in this release we add some improvements:<br>
 
 * More configuration options for the mapping between speed and analog signal:
   * Dead zones top and bottom of the signal range
@@ -124,7 +124,7 @@ Different types of spindles can be controlled by the firmware, including those t
 
 <figure><img src="../.gitbook/assets/662637957-2c1e6f6c-d849-4cbe-a686-31820f6cc5d2.png" alt="" width="563"><figcaption><p>Comparison of 0 to 10k RPM times on Z1</p></figcaption></figure>
 
-This spindle control type is can be used by the Carvera Air and Z1 machines without any hardware modification. When compared to the stock control system this reduces the time taken between commanded spindle rpm changes and to improve stability of the RPM control. Default spindle control on these machines continues to be unchanged from the original Makera firmware which implements a "double-pid" system. To switch to this smoother spindle control [follow the guide in the documentation](https://carvera-community.gitbook.io/docs/dev/firmware/features/spindle-control-types/analog-spindle-control#setup-on-ca1-or-z1). Early feedback suggest that this control method is between 30 and 80% faster acting at achieving a stable rpm.
+This spindle control type is can be used by the Carvera Air and Z1 machines without any hardware modification. When compared to the stock control system this reduces the time taken between commanded spindle rpm changes and to improve stability of the RPM control. Default spindle control on these machines continues to be unchanged from the original Makera firmware which implements a "double-pid" system. To switch to this smoother spindle control [follow the guide in the documentation](https://carvera-community.gitbook.io/docs/firmware/features/spindle-control-types/analog-spindle-control#setup-on-ca1-or-z1). Early feedback suggest that this control method is between 30 and 80% faster acting at achieving a stable rpm.
 
 ### Other Changes
 
