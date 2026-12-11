@@ -3,16 +3,18 @@
 The Community Controller is a [fork ](https://en.wikipedia.org/wiki/Fork_\(software_development\))of the Makera Carvera Controller that has a number of features and bug fixes added above and beyond the Makera software. See the [CHANGELOG](https://github.com/Carvera-Community/Carvera_Controller/blob/develop/CHANGELOG.md) and [screenshots](about.md#screenshots) for more details.
 
 * **3-axis** and advanced **probing** UI screens for various geometries (**corners**, **axis**, **bore/pocket**, **angles**) for use with a [true 3D touch probe](https://www.instructables.com/Carvera-Touch-Probe-Modifications/) (not the included XYZ probe block)
-* [**Pendant** device support](features/pendant-support.md) — **WHB04** family and **gamepads**
+* [**Pendant** device support](features/pendant-support.md) — **WHB04** family of devices and **gamepads**
 * [**Workspace Management**](features/workspace-management.md) options supporting multiple Work Coordinate Systems (WCS) From G54 to G59.3
 * [WCS Rotation](features/wcs-rotation.md) capability meaning no more tramming of vises for alignment
 * Options to **reduce** the **autolevel** probe **area** to avoid probing obstacles
+* [**Guided tour**](features/guided-tour.md) on first launch that walks through the basics of the user interface
 * **Tooltip support** for user guidance with over 110 tips and counting
 * Green **?** help buttons that open the matching docs page
 * **Background images** for bolt hole positions in probe/start screens; users can add their own too
 * Support for setting/changing to **custom tool numbers** beyond 1-6
+* Fully configurable [**keyboard shortcuts**](features/keyboard-shortcuts.md)
 * [Keyboard button](features/jogging-controls.md#keyboard-jogging) based **jog movement** controls
-* **No dial-home** back to Makera
+* **No dial-home** back to Makera or requirement to be on the internet
 * **Single portable binary** for Windows and Linux
 * **Laser Safety** prompt to **remind** operators to put on **safety glasses**
 * **Multiple developers** with their own **Carvera** machines _"drinking their own \[software] champagne"_ daily and working to improve the machine's capabilities.
@@ -23,15 +25,16 @@ The Community Controller is a [fork ](https://en.wikipedia.org/wiki/Fork_\(softw
   * Machine **reconnect** functionality with stored last used **machine network address** ([USB + WiFi](features/connection-and-protocol.md))
   * **Set Origin** Screen pre-populated with **current** offset values
   * **Collet Clamp/Unclamp** buttons in Tool Changer menu for the original Carvera
-  * Better file browser **upload-and-select** workflow; remote **multi-select** delete
-  * **Previous** file browsing location is **reopened** and **previously** used locations stored to **quick access list**
+  * [**File browser**](features/file-browser.md) with tab-based layout, batch upload/download
   * **Greater speed/feed** override scaling range from **10%** and up to **300%**
-  * Improved [**3D gcode viewer**](features/gcode-viewer.md) (view cube, ortho, colour schemes, tool-change markers, tool geometry visualization, Z1 live camera)
+  * Improved [**3D gcode viewer**](features/gcode-viewer.md) with view cube, colour schemes, tool visualization, [stock simulation](features/stock-simulation.md), bed visualization, ghost display, and [Z1 camera](features/z1-camera.md) support
+  * [**MDI terminal**](features/mdi-terminal.md) with intellisense popups, syntax highlighting, and auto-correct case
   * [**Continuous Jogging**](features/jogging-controls.md#continuous-jogging) support
   * [Auto-Reconnect capability](features/auto-reconnect.md)
   * [Logging](features/logging.md)
-  * [CMM Workbench](features/cmm_workbench.md) - CMM-style probing tool for building a 2D sketch of probed and constructed features, then exporting the design.
-  * [Facing Wizard](features/facing-widget.md)
+  * [CMM Workbench](features/cmm_workbench.md) — CMM-style probing tool for building a 2D sketch of probed and constructed features from a real object. Something like a reverse engineering tool.
+  * [Facing Wizard](features/facing-widget.md) with spiral, round spiral, and centre-origin strategies
+  * [One-click firmware updates](features/firmware-updater.md)
 
 ## **Screenshots**
 
