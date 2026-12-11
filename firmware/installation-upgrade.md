@@ -6,6 +6,10 @@
 Do note that the support they can provide maybe limited, and they may ask you to revert to Makera software to ensure that the issue is not specified to Community code. Reach out via the [bug report button](../controller/features/logging.md#viewing-logs) or in #mods in [Makera Discord](https://discord.gg/xwJMTD22) for Community support.
 {% endhint %}
 
+{% hint style="info" %}
+Starting with Controller version 2.3.0, firmware can be installed with a single click from the [Firmware Updater](../controller/features/firmware-updater.md) - it downloads the binary from GitHub, verifies its checksum, and uploads it to the machine. The manual steps below still work and are useful when the updater is not available.
+{% endhint %}
+
 ## Installation
 
 {% stepper %}
@@ -56,8 +60,27 @@ After resetting, you will need to reconnect the Controller. You can check if the
 
 If it's not possible to transfer the firmware using the Controller software it is always possible to change the firmware (even back to the Makera firmware) by:
 
+{% tabs %}
+{% tab title="Carvera / Carvera Air" %}
+
+
 1. Removing the SD card from the machine control board
 2. Insert the SD card to a computer
-3. Delete the `FIRMWARE.CUR` file
+3. Delete the `FIRMWARE.CUR` file if it exists on the SD card
 4. Copy the new firmware file to the root of the card with the filename `firmware.bin`
 5. Next time the control board powers on, it will flash this firmware file to itself
+{% endtab %}
+
+{% tab title="Z1 / Z1 Pro" %}
+
+
+
+
+1. Removing the SD card from the machine control board
+2. Insert the SD card to a computer
+3. Delete the `FIRMWARE.CUR` or `firmware.bin` file if these files exists on the sd card.
+4. Copy the new firmware file to the root of the card with the filename `lpc1768.bin`
+5. Next time the control board powers on, it will flash this firmware file to itself
+{% endtab %}
+{% endtabs %}
+
