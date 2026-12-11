@@ -12,8 +12,6 @@ This change shortens the time it takes from the spindle to reach the commanded s
 
 <figure><img src="../../../.gitbook/assets/662637957-2c1e6f6c-d849-4cbe-a686-31820f6cc5d2.png" alt=""><figcaption><p>Comparison of 0 to 10k RPM between the two control systems</p></figcaption></figure>
 
-
-
 Please note that the Carvera (C1) cannot make use of this spindle control method without replacing the spindle motor controller, only the Carvera Air and Z1 require no changes. The analog speed control functionality can also be used to replace the spindle motor controller on any of the machines.
 
 ### Firmware config
@@ -42,15 +40,17 @@ Available configuration keys:
 
 Commands below are entered in the [MDI console](../../../controller/features/mdi-terminal.md).
 
-{% hint style="info" %}
-The default rpm measurement config on the CA1/Z1 smoothes out the rpm values across 2.5 seconds. This negatively affects auto-tune.\
-\
-Set it to 0.1 before running auto-tune using: `config-set sd spindle.control_smoothing 0.1` and `reset`  before tuning
-{% endhint %}
-
 {% stepper %}
 {% step %}
-**Switch to analog control** Change the spindle type to analog then reset:
+**Set  spindle mode to analog with low control\_smoothing and reset to appy**
+
+The default rpm measurement config on the CA1/Z1 smoothes out the rpm values across 2.5 seconds. This negatively affects auto-tune. For this reason better performance is achieved with control\_smoothing set to 0.1s.
+
+{% code overflow="wrap" %}
+```
+config-set sd spindle.control_smoothing 0.1
+```
+{% endcode %}
 
 ```
 config-set sd spindle.type analog
@@ -84,6 +84,7 @@ To revert back to the original control system of the CA1 or Z1 simply run:
 
 ```
 config-set sd spindle.type pwm
+config-set sd spindle.control_smoothing 2.5
 reset
 ```
 
