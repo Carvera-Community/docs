@@ -14,6 +14,10 @@ The Controller software works on the following systems:
 
 ## OS Specific Notes
 
+### Windows
+
+We publish both a standalone .exe and a installable .msi package for the Windows platform. In the MSI metadata there is a limitation in version string formats. Only `major.minor.build`  is allowed, so pre-release suffixes like `-RC2` are stripped. The app's own window title always shows the full version (`v2.3.0-RC2`) however.
+
 ### MacOS
 
 You may get the error "Apple could not verify “Carvera Controller Community” is free of malware that may harm your Mac or compromise your privacy." as we do not currently sign our MacOS releases.
