@@ -5,6 +5,7 @@
 See the assets section of [latest release](https://github.com/carvera-community/carvera_controller/releases/latest) for installation packages for your system.
 
 * carveracontroller-community-\<version>-windows-x64.exe - Standalone Windows binary, without a installer
+* carveracontroller-community-\<version>-windows-x64.msi - Installable Windows package
 * carveracontroller-community-\<version>-Intel.dmg - MacOS with Intel CPU
 * carveracontroller-community-\<version>-AppleSilicon.dmg - MacOS with Apple CPU (M1 etc)
 * carveracontroller-community-\<version>-x86\_64.appimage - Linux AppImage for x64 systems
